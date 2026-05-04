@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Flask app for CICS</title>
+    </head>
+    <body>
+        <header>
+            <h1>Catalog items</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ItemID</th>
+                        <th>Description</th>
+                        <th>on Order</th>
+                        <th>in Stock</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in catalog %}
+                        <tr>
+                            <td>{{ item.ca_item_ref }}</td>
+                            <td>{{ item.ca_description }}</td>
+                            <td>{{ item.on_order }}</td>
+                            <td>{{ item.in_stock }}</td>
+                            <td>{{ item.ca_cost }}</td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </header>
+    </body>
+</html>
