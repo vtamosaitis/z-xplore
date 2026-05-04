@@ -9,6 +9,5 @@ def index():
 
 if __name__ == "__main__":
     app.run(
-        # host="204.90.115.200",
         port=0
     )
